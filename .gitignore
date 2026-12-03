@@ -1,0 +1,12 @@
+build/
+build-*/
+*.o
+*.a
+report.txt
+report*.json
+.vscode/
+plag-detect
+test_all
+
+# Local Python environment for report generation
+.venv/
